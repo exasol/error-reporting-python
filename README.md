@@ -64,7 +64,7 @@ error4 = error.ExaError(
 )
 ```
 
-Check out the [user guide](doc/user_guide/user_guide.md) for more details.
+Check out the [user guide](https://exasol.github.io/error-reporting-python/main/user_guide/user_guide.html) for more details.
 
 ## Tooling
 
@@ -72,7 +72,7 @@ The `exasol-error-reporting` library comes with a command line tool (`ec`) which
 by using its package/module entry point (`python -m exasol.error`).
 For detailed information about the usage consider consulting the help `ec --help` or `python -m exasol.error --help`.
 
-### Parsing the error definitions in a python file(s)
+### Parsing the error definitions in a Python file(s)
 
 ```shell
 ec parse some-python-file.py 
