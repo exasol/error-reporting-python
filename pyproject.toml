@@ -1,6 +1,6 @@
 [project]
 name = "exasol-error-reporting"
-version = "1.1.0"
+version = "1.2.0"
 description = "Exasol Python Error Reporting"
 authors = [
     { name = "Umit Buyuksahin", email = "umit.buyuksahin@exasol.com" },
