@@ -33,7 +33,7 @@ ec = "exasol.error._cli:main"
 [dependency-groups]
 dev = [
     "pytest>=7.1.2,<10",
-    "exasol-toolbox>=13.0.0, <14",
+    "exasol-toolbox>=14.0.1, <15",
 ]
 
 [tool.poetry]
