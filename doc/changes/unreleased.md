@@ -2,6 +2,8 @@
 
 ## Summary
 
+This release switches to [Trusted Publishing](https://docs.pypi.org/trusted-publishers/).
+
 ## Security Issues
 
 * #76: Fixed vulnerabilities by updating dependencies
@@ -16,3 +18,7 @@
 * #90: Updated to `exasol-toolbox` 10.0.0
 * #97: Removed support for Python 3.10 and updated to exasol-toolbox version 12.0.0
 * Removed support for Python < 3.11.5 and update exasol-toolbox to 13.0.0
+
+## Refactorings
+
+* #103: Switched to Trusted Publishing
